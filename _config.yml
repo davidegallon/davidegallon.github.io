@@ -150,8 +150,6 @@ content:
         # link_text: boringcompany.com
         sub_title: R&D Data Scientist
         caption: June 2022 - June 2023
-        quote: >
-         Inspire the next
         description: | # this will include new lines to allow paragraphs
          My primary responsibility was to design and implement innovative solutions to complex data-related problems, working closely with a international team of researchers and engineers.
          One of the major projects I have worked on is the development of a machine learning model to predict transformer's performance. The resulting model was integrated into the company's application.
