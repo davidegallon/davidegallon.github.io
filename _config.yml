@@ -102,19 +102,18 @@ content:
           [Code](https://github.com/deeplearningmethods/sad) · [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/05fb0f4e645cad23e0ab59d6b9901428-Abstract-Conference.html)
 
 
-  - title: Research # Title for the section
-    layout: list # Type of content section (list/text)
+
+  - title: Research
+    layout: list
     content:
       - layout: left
-        title: University of Muenster - Cluster of Excellence
+        title: University of Münster
         link: https://www.uni-muenster.de/AMM/show_perspage.shtml?id=1761
         link_text: University profile
-        sub_title:  PhD in Applied Mathematics
+        sub_title: PhD in Applied Mathematics
         caption: July 2023 - Current
-        #quote: >
-        # Inspire the next
         description: |
-        My PhD research focuses on diffusion models for scientific computing, neural methods for PDEs, and the convergence analysis of stochastic optimization algorithms. Supervisor: [Arnulf Jentzen](https://www.ajentzen.de/).
+          My PhD research focuses on diffusion models for scientific computing, neural methods for PDEs, and the convergence analysis of stochastic optimization algorithms. Supervisor: [Arnulf Jentzen](https://www.ajentzen.de/).
 
       - layout: left
         title: ETH Zürich
