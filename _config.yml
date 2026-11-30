@@ -57,36 +57,22 @@ about_content: | # this will include new lines to allow paragraphs
   [Publications](#publications) · [Research projects](#selected-research-projects) · [Research experience](#research) ·  [News](#news)
 
 
-content:
   - title: Publications
     layout: text
     content: |
-      **INEUS: Iterative Neural Solver for High-Dimensional PIDEs**<br>
-      Jean-Loup Dupret, **Davide Gallon**, Patrick Cheridito.<br>
-      **NeurIPS 2026 — accepted** · [ArXiv](https://arxiv.org/abs/2605.06281/) · [Code](https://github.com/jdupret97/INEUS)
+      Jean-Loup Dupret, **Davide Gallon**, Patrick Cheridito. *INEUS: Iterative Neural Solver for High-Dimensional PIDEs.* **NeurIPS 2026** (accepted). [ArXiv](https://arxiv.org/abs/2605.06281/) · [Code](https://github.com/jdupret97/INEUS)
 
-      **Physics-Informed Diffusion Models in Spectral Space**<br>
-      **Davide Gallon**, Philippe von Wurstemberger, Patrick Cheridito, Arnulf Jentzen.<br>
-      **ICML 2026** · [Proceedings](https://proceedings.mlr.press/v306/gallon26a.html) · [ArXiv](https://arxiv.org/abs/2602.09708/) · [Code](https://github.com/deeplearningmethods/PISD)
+      **Davide Gallon**, Philippe von Wurstemberger, Patrick Cheridito, Arnulf Jentzen. *Physics-Informed Diffusion Models in Spectral Space.* **ICML 2026**. [Proceedings](https://proceedings.mlr.press/v306/gallon26a.html) · [ArXiv](https://arxiv.org/abs/2602.09708/) · [Code](https://github.com/deeplearningmethods/PISD)
 
-      **SAD Neural Networks: Divergent Gradient Flows and Asymptotic Optimality via o-minimal Structures**<br>
-      Julian Kranz, **Davide Gallon**, Steffen Dereich, Arnulf Jentzen.<br>
-      **NeurIPS 2025** · [Proceedings](https://proceedings.neurips.cc/paper_files/paper/2025/hash/05fb0f4e645cad23e0ab59d6b9901428-Abstract-Conference.html) · [Code](https://github.com/deeplearningmethods/sad)
+      Julian Kranz, **Davide Gallon**, Steffen Dereich, Arnulf Jentzen. *SAD Neural Networks: Divergent Gradient Flows and Asymptotic Optimality via o-minimal Structures.* **NeurIPS 2025**. [Proceedings](https://proceedings.neurips.cc/paper_files/paper/2025/hash/05fb0f4e645cad23e0ab59d6b9901428-Abstract-Conference.html) · [Code](https://github.com/deeplearningmethods/sad)
 
       #### Preprints
 
-      **Strong error analysis for the stochastic momentum optimizer**<br>
-      **Davide Gallon**, Arnulf Jentzen.<br>
-      2026 · [ArXiv](https://arxiv.org/abs/2608.04245/)
+      **Davide Gallon**, Arnulf Jentzen. *Strong error analysis for the stochastic momentum optimizer.* (2026). [ArXiv](https://arxiv.org/abs/2608.04245/)
 
-      **An overview of diffusion models for generative artificial intelligence**<br>
-      **Davide Gallon**, Arnulf Jentzen, Philippe von Wurstemberger.<br>
-      2024 · [ArXiv](https://arxiv.org/abs/2412.01371/)
+      **Davide Gallon**, Arnulf Jentzen, Philippe von Wurstemberger. *An overview of diffusion models for generative artificial intelligence.* (2024). [ArXiv](https://arxiv.org/abs/2412.01371/)
 
-      **Blow up phenomena for gradient descent optimization methods in the training of artificial neural networks**<br>
-      **Davide Gallon**, Arnulf Jentzen, Felix Lindner.<br>
-      2022 · [ArXiv](https://arxiv.org/abs/2211.15641/)
-
+      **Davide Gallon**, Arnulf Jentzen, Felix Lindner. *Blow up phenomena for gradient descent optimization methods in the training of artificial neural networks.* (2022). [ArXiv](https://arxiv.org/abs/2211.15641/)
 
   - title: Research # Title for the section
     layout: list # Type of content section (list/text)
@@ -153,37 +139,7 @@ content:
 
           [Code](https://github.com/deeplearningmethods/sad) · [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/05fb0f4e645cad23e0ab59d6b9901428-Abstract-Conference.html)
 
-      - layout: top-middle
-        title: News
-        #link: github.com/sproogen
-        # link_text: Project Website
-        #additional_links:
-        #  - title:  sproogen/modern-resume-theme
-        #    icon: fab fa-github
-        #    url: github.com/sproogen/modern-resume-theme
-          # - title:  Github page for project (eg. sproogen/modern-resume-theme)
-          #   icon: fab fa-github
-          #   url: Link to project (eg. sproogen.github.io/modern-resume-theme)
-        #quote: >
-        #  ...
-        description: | # this will include new lines to allow paragraphs
 
-          (Upcoming) I will be in Paris for NeurIPS 2026. Our paper [*INEUS: Iterative Neural Solver for High-Dimensional PIDEs*](https://arxiv.org/abs/2605.06281) was accepted at the conference.
-
-          (Winter semester 2026–27) I am organizing a machine learning seminar at the University of Münster.
-
-          (July 2026) I attended the International Conference on Machine Learning ([ICML 2026](https://icml.cc/Conferences/2026)) in Seoul, South Korea, where I presented our paper [*Physics-Informed Diffusion Models in Spectral Space*](https://proceedings.mlr.press/v306/gallon26a.html), co-authored with Philippe von Wurstemberger, Patrick Cheridito, and Arnulf Jentzen.
-
-          (April 2026 - September 2026) I was the teaching assistant for the course [Numerical Methods for PDEs II](https://studium.uni-muenster.de/qisserver/rds?state=verpublish&status=init&vmfile=no&moduleCall=webInfo&publishConfFile=webInfo&publishSubDir=veranstaltung&publishid=452773&noDBAction=y&init=y) at the University of Münster.
-
-          (December 2025) I attended the Conference on Neural Information Processing Systems ([NeurIPS 2025](https://neurips.cc/Conferences/2025)) in San Diego with the paper *SAD Neural Networks: Divergent Gradient Flows and Asymptotic Optimality via o-minimal Structures* by Julian Kranz, Davide Gallon, Steffen Dereich, and Arnulf Jentzen.
-
-
-          (September 2024) I attended the [Mediterranean Machine Learning Summer School](https://www.m2lschool.org/past-editions/m2l-2024-italy) in Milan.
-
-          (August 2024) I attended the [Deep Learning Theory Summer School](https://mlschool.princeton.edu/) at Princeton.
-
-          (April 2024 - September 2024) I was the teaching assistant for the course [Numerical Optimization](https://studium.uni-muenster.de/qisserver/rds?state=verpublish&status=init&vmfile=no&publishid=409818&moduleCall=webInfo&publishConfFile=webInfo&publishSubDir=veranstaltung) at the University of Münster.
 
   - title: Experience # Title for the section
     layout: list # Type of content section (list/text)
@@ -216,6 +172,39 @@ content:
         sub_title: Bachelor degree in Mathematics
         description: | # this will include new lines to allow paragraphs
           The Bachelor in Mathematics program provided me a comprehensive education in theoretical and applied mathematics.
+
+      - layout: top-middle
+        title: News
+        #link: github.com/sproogen
+        # link_text: Project Website
+        #additional_links:
+        #  - title:  sproogen/modern-resume-theme
+        #    icon: fab fa-github
+        #    url: github.com/sproogen/modern-resume-theme
+          # - title:  Github page for project (eg. sproogen/modern-resume-theme)
+          #   icon: fab fa-github
+          #   url: Link to project (eg. sproogen.github.io/modern-resume-theme)
+        #quote: >
+        #  ...
+        description: | # this will include new lines to allow paragraphs
+
+          (Upcoming) I will be in Paris for NeurIPS 2026. Our paper [*INEUS: Iterative Neural Solver for High-Dimensional PIDEs*](https://arxiv.org/abs/2605.06281) was accepted at the conference.
+
+          (Winter semester 2026–27) I am organizing a machine learning seminar at the University of Münster.
+
+          (July 2026) I attended the International Conference on Machine Learning ([ICML 2026](https://icml.cc/Conferences/2026)) in Seoul, South Korea, where I presented our paper [*Physics-Informed Diffusion Models in Spectral Space*](https://proceedings.mlr.press/v306/gallon26a.html), co-authored with Philippe von Wurstemberger, Patrick Cheridito, and Arnulf Jentzen.
+
+          (April 2026 - September 2026) I was the teaching assistant for the course [Numerical Methods for PDEs II](https://studium.uni-muenster.de/qisserver/rds?state=verpublish&status=init&vmfile=no&moduleCall=webInfo&publishConfFile=webInfo&publishSubDir=veranstaltung&publishid=452773&noDBAction=y&init=y) at the University of Münster.
+
+          (December 2025) I attended the Conference on Neural Information Processing Systems ([NeurIPS 2025](https://neurips.cc/Conferences/2025)) in San Diego with the paper *SAD Neural Networks: Divergent Gradient Flows and Asymptotic Optimality via o-minimal Structures* by Julian Kranz, Davide Gallon, Steffen Dereich, and Arnulf Jentzen.
+
+
+          (September 2024) I attended the [Mediterranean Machine Learning Summer School](https://www.m2lschool.org/past-editions/m2l-2024-italy) in Milan.
+
+          (August 2024) I attended the [Deep Learning Theory Summer School](https://mlschool.princeton.edu/) at Princeton.
+
+          (April 2024 - September 2024) I was the teaching assistant for the course [Numerical Optimization](https://studium.uni-muenster.de/qisserver/rds?state=verpublish&status=init&vmfile=no&publishid=409818&moduleCall=webInfo&publishConfFile=webInfo&publishSubDir=veranstaltung) at the University of Münster.
+
 
 # Footer
 footer_show_references: true
