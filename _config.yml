@@ -78,7 +78,7 @@ content:
     layout: list # Type of content section (list/text)
     content:
       - layout: left
-        title: University of Muenster - Cluster of Excellence Mathematics
+        title: University of Muenster - Cluster of Excellence
         link: https://www.uni-muenster.de/AMM/show_perspage.shtml?id=1761
         link_text: University profile
         sub_title:  PhD in Applied Mathematics
@@ -94,23 +94,6 @@ content:
         caption: March 2025–March 2026
         description: |
           I spent a year at ETH Zürich under the supervision of [Patrick Cheridito](https://people.math.ethz.ch/~patrickc/).
-
-  - title: Advanced Training
-    layout: list
-    content:
-      - layout: top
-        title: Deep Learning Theory Summer School
-        sub_title: Princeton University · Participant
-        caption: August 2024 · Princeton, USA
-        description: |
-          I attended the [Deep Learning Theory Summer School](https://mlschool.princeton.edu/) at Princeton.
-
-      - layout: top
-        title: Mediterranean Machine Learning Summer School
-        sub_title: M2L · Participant
-        caption: September 2024 · Milan, Italy
-        description: |
-          I attended the [Mediterranean Machine Learning Summer School](https://www.m2lschool.org/past-editions/m2l-2024-italy) in Milan organizes by Google DeepMind.
 
   - title: Selected Research Projects
     layout: list
@@ -135,13 +118,30 @@ content:
         title: SAD Neural Networks
         sub_title: NeurIPS 2025 
         description: |
-          I wrote the experiments, including training and evaluation for polynomial regression, the heat and Black–Scholes PDEs, and MNIST classification.
+          I implemented the experimental code, including training and evaluation for polynomial regression, the heat and Black–Scholes PDEs, and MNIST classification.
 
           [Code](https://github.com/deeplearningmethods/sad) · [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/05fb0f4e645cad23e0ab59d6b9901428-Abstract-Conference.html)
 
 
+ - title: Advanced Training
+    layout: list
+    content:
+      - layout: top
+        title: Deep Learning Theory Summer School
+        sub_title: Princeton University · Participant
+        caption: August 2024 · Princeton, USA
+        description: |
+          I attended the [Deep Learning Theory Summer School](https://mlschool.princeton.edu/) at Princeton.
 
-  - title: Experience # Title for the section
+      - layout: top
+        title: Mediterranean Machine Learning Summer School
+        sub_title: M2L · Participant
+        caption: September 2024 · Milan, Italy
+        description: |
+          I attended the [Mediterranean Machine Learning Summer School](https://www.m2lschool.org/past-editions/m2l-2024-italy) in Milan organized by Google DeepMind.
+
+
+  - title: Industry Experience # Title for the section
     layout: list # Type of content section (list/text)
     content:
       - layout: left
@@ -151,7 +151,7 @@ content:
         sub_title: R&D Data Scientist
         caption: June 2022 - June 2023
         description: | # this will include new lines to allow paragraphs
-         My primary responsibility was to design and implement innovative solutions to complex data-related problems, working closely with a international team of researchers and engineers.
+         My primary responsibility was to design and implement innovative solutions to complex data-related problems, working closely with an international team of researchers and engineers.
          One of the major projects I have worked on is the development of a machine learning model to predict transformer's performance. The resulting model was integrated into the company's application.
 
   - title: Education # Title for the section
@@ -169,7 +169,7 @@ content:
         caption: October 2016 - September 2019
         sub_title: Bachelor degree in Mathematics
         description: | # this will include new lines to allow paragraphs
-          The Bachelor in Mathematics program provided me a comprehensive education in theoretical and applied mathematics.
+          The Bachelor in Mathematics program provided me with a comprehensive education in theoretical and applied mathematics.
 
       - layout: top-middle
         title: News
