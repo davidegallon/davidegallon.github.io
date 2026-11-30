@@ -56,7 +56,7 @@ about_content: | # this will include new lines to allow paragraphs
 
   [Publications](#publications) · [Research projects](#selected-research-projects) · [Research experience](#research) ·  [News](#news)
 
-
+content:
   - title: Publications
     layout: text
     content: |
