@@ -117,7 +117,7 @@ content:
     content:
       - layout: left
         title: PISD
-        sub_title: ICML 2026 · First author
+        sub_title: ICML 2026 
         description: |
           I wrote the PyTorch implementation for PISD, a spectral diffusion method for generating PDE solutions and reconstructing them from sparse observations. The release includes spectral preprocessing, distributed training with `torchrun`, inference configurations, and pretrained checkpoints.
 
@@ -125,7 +125,7 @@ content:
 
       - layout: left
         title: INEUS
-        sub_title: NeurIPS 2026 · Coauthor
+        sub_title: NeurIPS 2026 
         description: |
           I implemented part of the numerical experiments for INEUS and prepared the code for public release.
 
@@ -133,7 +133,7 @@ content:
 
       - layout: left
         title: SAD Neural Networks
-        sub_title: NeurIPS 2025 · Coauthor
+        sub_title: NeurIPS 2025 
         description: |
           I wrote the experiments, including training and evaluation for polynomial regression, the heat and Black–Scholes PDEs, and MNIST classification.
 
