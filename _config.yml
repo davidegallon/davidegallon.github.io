@@ -88,7 +88,6 @@ content:
       2022 · [ArXiv](https://arxiv.org/abs/2211.15641/)
 
 
-content:
   - title: Research # Title for the section
     layout: list # Type of content section (list/text)
     content:
@@ -110,7 +109,7 @@ content:
         description: |
           I spent a year at ETH Zürich under the supervision of [Patrick Cheridito](https://people.math.ethz.ch/~patrickc/).
 
-- title: Advanced Training
+  - title: Advanced Training
     layout: list
     content:
       - layout: top
