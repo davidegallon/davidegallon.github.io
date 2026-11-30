@@ -54,7 +54,7 @@ about_content: | # this will include new lines to allow paragraphs
 
   My research has been published at **ICML** and **NeurIPS**. Before starting my PhD, I worked as an R&D Data Scientist at Hitachi Energy.
 
-  [Publications](#publications) · [Research projects](#selected-research-projects) · [Research experience](#research) · [Summer schools](#advanced-training) · [News](#news)
+  [Publications](#publications) · [Research projects](#selected-research-projects) · [Research experience](#research) ·  [News](#news)
 
 
 content:
@@ -124,7 +124,7 @@ content:
         sub_title: M2L · Participant
         caption: September 2024 · Milan, Italy
         description: |
-          I attended the [Mediterranean Machine Learning Summer School](https://www.m2lschool.org/past-editions/m2l-2024-italy) in Milan.
+          I attended the [Mediterranean Machine Learning Summer School](https://www.m2lschool.org/past-editions/m2l-2024-italy) in Milan organizes by Google DeepMind.
 
   - title: Selected Research Projects
     layout: list
@@ -149,7 +149,7 @@ content:
         title: SAD Neural Networks
         sub_title: NeurIPS 2025 · Coauthor
         description: |
-          I wrote and maintain the experimental software, including training and evaluation for polynomial regression, the heat and Black–Scholes PDEs, and MNIST classification.
+          I wrote the experiments, including training and evaluation for polynomial regression, the heat and Black–Scholes PDEs, and MNIST classification.
 
           [Code](https://github.com/deeplearningmethods/sad) · [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/05fb0f4e645cad23e0ab59d6b9901428-Abstract-Conference.html)
 
