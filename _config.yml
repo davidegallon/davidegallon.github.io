@@ -74,7 +74,7 @@ content:
 
       **Davide Gallon**, Arnulf Jentzen, Felix Lindner. *Blow up phenomena for gradient descent optimization methods in the training of artificial neural networks.* (2022). [ArXiv](https://arxiv.org/abs/2211.15641/)
 
-- title: Selected Research Projects
+  - title: Selected Research Projects
     layout: list
     content:
       - layout: left
@@ -113,8 +113,8 @@ content:
         caption: July 2023 - Current
         #quote: >
         # Inspire the next
-       description: |
-          My PhD research focuses on diffusion models for scientific computing, neural methods for PDEs, and the convergence analysis of stochastic optimization algorithms. Supervisor: [Arnulf Jentzen](https://www.ajentzen.de/).
+        description: |
+        My PhD research focuses on diffusion models for scientific computing, neural methods for PDEs, and the convergence analysis of stochastic optimization algorithms. Supervisor: [Arnulf Jentzen](https://www.ajentzen.de/).
 
       - layout: left
         title: ETH Zürich
@@ -124,7 +124,7 @@ content:
           I spent a year at ETH Zürich under the supervision of [Patrick Cheridito](https://people.math.ethz.ch/~patrickc/).
 
 
- - title: Advanced Training
+  - title: Advanced Training
     layout: list
     content:
       - layout: top
