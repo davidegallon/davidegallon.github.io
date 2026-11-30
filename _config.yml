@@ -74,28 +74,7 @@ content:
 
       **Davide Gallon**, Arnulf Jentzen, Felix Lindner. *Blow up phenomena for gradient descent optimization methods in the training of artificial neural networks.* (2022). [ArXiv](https://arxiv.org/abs/2211.15641/)
 
-  - title: Research # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        title: University of Muenster - Cluster of Excellence
-        link: https://www.uni-muenster.de/AMM/show_perspage.shtml?id=1761
-        link_text: University profile
-        sub_title:  PhD in Applied Mathematics
-        caption: July 2023 - Current
-        #quote: >
-        # Inspire the next
-        description: | # this will include new lines to allow paragraphs
-         The PhD focuses on exploring novel techniques in Machine Learning and their mathematical understanding. Supervisor: [Arnulf Jentzen](https://www.ajentzen.de/).
-
-      - layout: left
-        title: ETH Zürich
-        sub_title: Visiting PhD Student
-        caption: March 2025–March 2026
-        description: |
-          I spent a year at ETH Zürich under the supervision of [Patrick Cheridito](https://people.math.ethz.ch/~patrickc/).
-
-  - title: Selected Research Projects
+- title: Selected Research Projects
     layout: list
     content:
       - layout: left
@@ -121,6 +100,28 @@ content:
           I implemented the experimental code, including training and evaluation for polynomial regression, the heat and Black–Scholes PDEs, and MNIST classification.
 
           [Code](https://github.com/deeplearningmethods/sad) · [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/05fb0f4e645cad23e0ab59d6b9901428-Abstract-Conference.html)
+
+
+  - title: Research # Title for the section
+    layout: list # Type of content section (list/text)
+    content:
+      - layout: left
+        title: University of Muenster - Cluster of Excellence
+        link: https://www.uni-muenster.de/AMM/show_perspage.shtml?id=1761
+        link_text: University profile
+        sub_title:  PhD in Applied Mathematics
+        caption: July 2023 - Current
+        #quote: >
+        # Inspire the next
+       description: |
+          My PhD research focuses on diffusion models for scientific computing, neural methods for PDEs, and the convergence analysis of stochastic optimization algorithms. Supervisor: [Arnulf Jentzen](https://www.ajentzen.de/).
+
+      - layout: left
+        title: ETH Zürich
+        sub_title: Visiting PhD Student
+        caption: March 2025–March 2026
+        description: |
+          I spent a year at ETH Zürich under the supervision of [Patrick Cheridito](https://people.math.ethz.ch/~patrickc/).
 
 
  - title: Advanced Training
